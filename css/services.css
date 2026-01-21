@@ -1,0 +1,47 @@
+h1{
+    text-align: center;
+    font-size: 75px;
+    text-decoration: underline;
+
+}
+#shipping{
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+#p1{
+     font-weight: bold;
+}
+.p2{
+    font-style: italic;
+}
+#div1{
+    background-color: skyblue;
+    margin: 60px;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+    
+}
+#div1:hover{
+    background-color: darkblue;
+    
+}
+#VIP{
+    color: white;
+    display: flex;
+    margin: 60px;
+    gap: 20px;
+    background-color: aqua;
+    border-radius: 20px;
+    padding: 30px;
+}
+#VIP img{
+    border-radius: 10px;
+}
+#VIP:hover{
+    background-color: blue;
+}
+#main{
+    display: flex;
+}
